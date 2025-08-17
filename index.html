@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regras de Avaliação - Progressão Salarial</title>
+    <meta name="description" content="Sistema transparente e equitativo para concessão de níveis salariais baseado em critérios objetivos e mérito profissional">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="min-h-screen bg-blue-50 flex items-center justify-center p-4">
+        <div class="container mx-auto max-w-7xl">
+            <header class="text-center mb-8">
+                <h1 class="text-4xl font-bold text-gray-800 mb-4">
+                    Regras de Avaliação de Progressão Salarial
+                </h1>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Sistema transparente e equitativo para concessão de níveis salariais
+                    baseado em critérios objetivos e mérito profissional
+                </p>
+            </header>
+
+            <div class="tabs-container">
+                <div class="tabs-list">
+                    <button class="tab-trigger active" data-tab="regras">Regras</button>
+                    <button class="tab-trigger" data-tab="ranking">Ranking</button>
+                </div>
+
+                <!-- Tab Content: Regras -->
+                <div id="regras" class="tab-content active">
+                    <div class="space-y-6">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect width="18" height="18" x="3" y="3" rx="2"/>
+                                        <path d="M12 8v8"/>
+                                        <path d="m8 12 4 4 4-4"/>
+                                    </svg>
+                                    Objetivo da Progressão Salarial
+                                </h3>
+                            </div>
+                            <div class="card-content">
+                                <p>
+                                    Estabelecer critérios claros, objetivos e equitativos para a
+                                    concessão de nível salarial, respeitando as limitações
+                                    orçamentárias e buscando evitar discrepâncias entre colaboradores de
+                                    mesma área e conhecimento técnico.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">Critério Básico</h3>
+                            </div>
+                            <div class="card-content">
+                                <p>
+                                    A concessão de nível salarial fundamenta-se na gestão estratégica dos recursos, 
+                                    buscando a equidade entre os colaboradores e a otimização do orçamento disponível.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">Metodologia de Cálculo</h3>
+                                <p class="card-description">
+                                    Como é calculada a nota ponderada de cada colaborador
+                                </p>
+                            </div>
+                            <div class="card-content">
+                                <div class="formula-box">
+                                    <code>
+                                        Nota Ponderada = (Otimização × 0.25) + (Distorções × 0.30) + (Desempenho × 0.20) + (Participação × 0.15) + (Proficiência × 0.10)
+                                    </code>
+                                </div>
+                                <div class="criteria-list">
+                                    <div class="criteria-item">
+                                        <h4>Otimização (25%)</h4>
+                                        <p>A pontuação visa priorizar os colaboradores que estão no ciclo ideal para concessão de nível. A nota é atribuída com base no tempo desde a última concessão de nível, seguindo uma pontuação decrescente: máxima para 12 meses, média para 6 meses e nula para recém-contemplados.</p>
+                                    </div>
+                                    <div class="criteria-item">
+                                        <h4>Distorções (30%)</h4>
+                                        <p>Este critério busca corrigir desequilíbrios salariais e promover a equidade. A nota é calculada com base na defasagem salarial do colaborador em comparação com seus pares — profissionais da mesma área e com até três anos de diferença no tempo de casa. Quanto maior a defasagem identificada, maior a pontuação.</p>
+                                    </div>
+                                    <div class="criteria-item">
+                                        <h4>Desempenho (20%)</h4>
+                                        <p>O desempenho é avaliado pelo GDR, sendo necessário atingir no mínimo 75% para ser elegível. Para garantir a equidade entre as equipes, as notas dos supervisores são normalizadas, de modo que o colaborador mais bem avaliado de cada grupo receba a mesma pontuação.</p>
+                                    </div>
+                                    <div class="criteria-item">
+                                        <h4>Participação (15%)</h4>
+                                        <p>Incentiva o desenvolvimento contínuo através da participação em cursos, certificações ou projetos estratégicos. A critério do gerente, e com base em justificativas práticas, o colaborador pode receber a totalidade dos pontos ou não, dependendo do valor agregado por suas iniciativas.</p>
+                                    </div>
+                                    <div class="criteria-item">
+                                        <h4>Proficiência e Autonomia (10%)</h4>
+                                        <p>Avalia se o colaborador opera e atua com proficiência e autonomia em todas as suas áreas de responsabilidade, demonstrando domínio técnico e independência na execução de suas tarefas.</p>
+                                    </div>
+                                    <div class="criteria-item">
+                                        <h4>Tempo de Casa (Critério de Desempate)</h4>
+                                        <p>Valoriza a experiência e o comprometimento do colaborador com a instituição. Em caso de empate na nota ponderada, o colaborador com maior tempo de casa terá prioridade no ranking.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab Content: Ranking -->
+                <div id="ranking" class="tab-content">
+                    <div class="space-y-6">
+                        <div class="card">
+                            <div class="card-header">
+                                <div class="ranking-header">
+                                    <div>
+                                        <h3 class="card-title">Ranking Geral</h3>
+                                        <p class="card-description">
+                                            Ranking final baseado nas notas ponderadas, com indicação de
+                                            quem será contemplado.
+                                        </p>
+                                    </div>
+                                    <div class="controls">
+                                        <div class="input-group">
+                                            <label for="limite">Limite Orçamentário</label>
+                                            <input type="number" id="limite" value="10" min="1">
+                                        </div>
+                                        <div class="button-group">
+                                            <button class="btn btn-primary" onclick="openAddForm()">
+                                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                    <path d="M5 12h14"/>
+                                                    <path d="m12 5 7 7-7 7"/>
+                                                </svg>
+                                                Incluir Colaborador
+                                            </button>
+                                            <button class="btn btn-destructive" onclick="showClearDialog()">
+                                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                    <path d="m3 6 3 0"/>
+                                                    <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/>
+                                                    <path d="m8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>
+                                                </svg>
+                                                Limpar Tabela
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <div class="table-container">
+                                    <table id="ranking-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Ranking</th>
+                                                <th>Grupo</th>
+                                                <th>Colaborador</th>
+                                                <th>Participação</th>
+                                                <th>Nota Ponderada</th>
+                                                <th>Tempo de Casa (anos)</th>
+                                                <th>Status</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="ranking-body">
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">Seção para Dados Reais</h3>
+                                <p class="card-description">
+                                    Esta seção será utilizada para inserir os dados reais dos
+                                    colaboradores quando disponíveis
+                                </p>
+                            </div>
+                            <div class="card-content">
+                                <h4>Instruções para Preenchimento:</h4>
+                                <ul class="instructions-list">
+                                    <li>Substitua os dados de exemplo pelos dados reais dos colaboradores</li>
+                                    <li>Mantenha a mesma estrutura de colunas</li>
+                                    <li>O critério "Tempo de Casa" será usado automaticamente para desempate</li>
+                                    <li>Defina o limite orçamentário (número de colaboradores que podem ser contemplados)</li>
+                                    <li>Execute novamente o script de cálculo para gerar o ranking atualizado</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for Adding/Editing Colaborador -->
+    <div id="colaborador-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Incluir Novo Colaborador</h3>
+                <button class="close-btn" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="colaborador-form">
+                    <div class="form-group">
+                        <label for="grupo">Grupo</label>
+                        <input type="text" id="grupo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="colaborador">Colaborador</label>
+                        <input type="text" id="colaborador" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="tempo">Tempo de Casa (anos)</label>
+                        <input type="number" id="tempo" min="0" required>
+                    </div>
+
+                    <div class="form-group radio-group">
+                        <div class="radio-header">
+                            <label>Otimização</label>
+                            <button type="button" class="info-btn" onclick="showCriteriaInfo(0)">ℹ</button>
+                        </div>
+                        <div class="radio-options">
+                            <label><input type="radio" name="otimizacao" value="100"> 12 meses (Nota 100)</label>
+                            <label><input type="radio" name="otimizacao" value="50"> 6 meses (Nota 50)</label>
+                            <label><input type="radio" name="otimizacao" value="0"> 0 ou 18 meses (Nota 0)</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group radio-group">
+                        <div class="radio-header">
+                            <label>Distorções (defasagem salarial)</label>
+                            <button type="button" class="info-btn" onclick="showCriteriaInfo(1)">ℹ</button>
+                        </div>
+                        <div class="radio-options">
+                            <label><input type="radio" name="distorcoes" value="100"> Existe par com 2 níveis ou mais acima (Nota 100)</label>
+                            <label><input type="radio" name="distorcoes" value="50"> Existe par com 1 nível acima (Nota 50)</label>
+                            <label><input type="radio" name="distorcoes" value="0"> Sem pares com níveis acima (Nota 0)</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group radio-group">
+                        <div class="radio-header">
+                            <label>Desempenho (avaliação GDR)</label>
+                            <button type="button" class="info-btn" onclick="showCriteriaInfo(2)">ℹ</button>
+                        </div>
+                        <div class="radio-options">
+                            <label><input type="radio" name="desempenho" value="100"> Acima ou igual a 75% (Nota 100)</label>
+                            <label><input type="radio" name="desempenho" value="0"> Abaixo de 75% (Nota 0)</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group radio-group">
+                        <div class="radio-header">
+                            <label>Participação (cursos, certificações, projetos)</label>
+                            <button type="button" class="info-btn" onclick="showCriteriaInfo(3)">ℹ</button>
+                        </div>
+                        <div class="radio-options">
+                            <label><input type="radio" name="participacao" value="100"> Sim (Nota 100)</label>
+                            <label><input type="radio" name="participacao" value="0"> Não (Nota 0)</label>
+                        </div>
+                        <div class="form-group" id="participacao-descricao-group" style="display: none;">
+                            <label for="participacaoDescricao">Descreva qual:</label>
+                            <textarea id="participacaoDescricao" rows="3"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-group radio-group">
+                        <div class="radio-header">
+                            <label>Proficiência e Autonomia</label>
+                            <button type="button" class="info-btn" onclick="showCriteriaInfo(4)">ℹ</button>
+                        </div>
+                        <div class="radio-options">
+                            <label><input type="radio" name="proficiencia" value="100"> Sim (Nota 100)</label>
+                            <label><input type="radio" name="proficiencia" value="50"> Parcialmente (Nota 50)</label>
+                            <label><input type="radio" name="proficiencia" value="0"> Não (Nota 0)</label>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" onclick="closeModal()">Cancelar</button>
+                <button type="button" class="btn btn-primary" onclick="saveColaborador()">Salvar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Clear Confirmation Modal -->
+    <div id="clear-modal" class="modal">
+        <div class="modal-content small">
+            <div class="modal-header">
+                <h3>Você tem certeza?</h3>
+            </div>
+            <div class="modal-body">
+                <p>Essa ação não pode ser desfeita. Isso irá remover permanentemente todos os dados da tabela.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" onclick="closeClearDialog()">Cancelar</button>
+                <button type="button" class="btn btn-destructive" onclick="clearAllData()">Confirmar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Criteria Info Modal -->
+    <div id="criteria-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="criteria-title">Critério</h3>
+                <button class="close-btn" onclick="closeCriteriaModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="criteria-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
